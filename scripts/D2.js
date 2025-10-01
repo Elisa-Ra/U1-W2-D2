@@ -34,7 +34,7 @@ if (n2 % 5 === 0) {
 */
 
 let n3 = 8;
-if (n2 === 8 || n3 === 8 || n2 + n3 === 8 || n2 - n3 === 8) {
+if (n2 === 8 || n3 === 8 || n2 + n3 === 8 || n2 - n3 === 8 || n3 - n2 === 8) {
   console.log("otto ok");
 } else {
   console.log("otto no");
@@ -65,12 +65,12 @@ console.log(checkout);
 let totalShoppingCart1 = 40;
 const shipping1 = 10;
 let checkout1;
-let blackFriday = (20 * 100) / 100;
+let blackFriday = totalShoppingCart1 * 0.8;
 
-if (totalShoppingCart1 - blackFriday > 50) {
-  checkout1 = totalShoppingCart1 - blackFriday;
+if (blackFriday > 50) {
+  checkout1 = blackFriday;
 } else {
-  checkout1 = totalShoppingCart1 - blackFriday + shipping1;
+  checkout1 = blackFriday + shipping1;
 }
 console.log(checkout1);
 
